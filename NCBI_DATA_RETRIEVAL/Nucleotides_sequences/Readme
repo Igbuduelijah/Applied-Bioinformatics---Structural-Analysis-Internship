@@ -1,1 +1,4 @@
-
+This repository contains DNA sequence data from the Escherichia coli K-12 MG1655 genome, retrieved from the NCBI database.
+The first file shows the raw nucleotide sequence (3075 bp) with its accession number NC_000913.3.
+The second file contains the GenBank record with details about the sequence, organism, and research references.
+Together, these files show how to explore NCBI databases and retrieve biological sequence information.
