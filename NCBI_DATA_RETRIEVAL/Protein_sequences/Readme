@@ -1,1 +1,6 @@
+This repository contains protein sequence data for beta-galactosidase from Escherichia coli K-12 MG1655, retrieved from the NCBI database. 
+The first file shows the raw amino acid sequence (1024 aa) with its accession number NP_414878.1. 
+The second file contains the GenBank record with details about the protein, organism, and research references. 
+Together, these files show how to explore NCBI databases and retrieve protein sequence information.
+
 
