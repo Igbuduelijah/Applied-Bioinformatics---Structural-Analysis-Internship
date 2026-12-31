@@ -1,1 +1,6 @@
+This file contains the FASTA protein sequence for Escherichia coli beta-galactosidase (UniProt Accession: P00722, gene: lacZ) retrieved from UniProt.
+The sequence is 1024 amino acids long, starting with MTMIT... and ending with ...WCQK.
+The FASTA header includes the entry status (Reviewed/Swiss-Prot), organism (Escherichia coli strain K12), taxonomy ID (83333), and protein existence evidence (PE=1).
+This file demonstrates successful protein sequence retrieval and identification from the UniProt database.
+
 
